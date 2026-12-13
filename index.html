@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="صفحات الدروس العربية الممسوحة ضوئيًا، معروضة كل صفحة على حدة للقراءة مباشرة.">
+  <meta name="theme-color" content="#123b4a">
+  <title>صفحات دروس اللغة العربية</title>
+  <style>
+    :root { color-scheme: light; --ink:#17333d; --muted:#607982; --teal:#267a78; --dark:#123b4a; --paper:#f5f8f5; --line:#dbe8e4; --gold:#f5c76f; font-family:"Segoe UI",Tahoma,Arial,sans-serif; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); line-height:1.7; }
+    a { color:inherit; }
+    .wrap { width:min(980px,calc(100% - 32px)); margin-inline:auto; }
+    header { background:var(--dark); color:white; padding:34px 0 38px; }
+    .brand { color:#c9e5dc; font-size:14px; font-weight:700; }
+    h1 { margin:9px 0; font-size:clamp(30px,5vw,48px); line-height:1.25; }
+    header p { margin:8px 0 20px; max-width:680px; color:#d8e9e6; font-size:17px; }
+    .button { display:inline-flex; align-items:center; justify-content:center; text-decoration:none; border-radius:10px; padding:9px 14px; font-weight:700; }
+    .button.primary { background:var(--gold); color:#283c3f; }
+    .button.outline { border:1px solid #ffffff66; color:white; }
+    main { padding:28px 0 50px; }
+    .intro { margin:0 0 24px; color:var(--muted); }
+    .lesson { margin:0 0 34px; scroll-margin-top:16px; }
+    .lesson-head { background:white; border:1px solid var(--line); border-radius:16px; padding:18px; }
+    .lesson-head h2 { margin:0; font-size:24px; }
+    .lesson-head p { margin:4px 0 12px; color:var(--muted); }
+    .lesson-actions { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+    .download { color:var(--teal); font-size:14px; font-weight:700; }
+    .page-nav { display:flex; gap:7px; flex-wrap:wrap; margin-top:15px; }
+    .page-nav a { display:inline-grid; place-items:center; min-width:35px; height:35px; padding:0 8px; border:1px solid var(--line); border-radius:9px; background:#f8fbf9; color:var(--teal); text-decoration:none; font-size:13px; font-weight:700; }
+    .page-nav a:hover, .page-nav a:focus-visible { background:#e6f2ed; outline:2px solid #8fc5b8; outline-offset:1px; }
+    .pages { display:grid; gap:18px; margin-top:15px; }
+    figure.page { margin:0; padding:12px; background:white; border:1px solid var(--line); border-radius:15px; box-shadow:0 8px 22px #143c490b; scroll-margin-top:14px; }
+    figure.page img { display:block; width:100%; height:auto; border-radius:7px; background:#f1f2ef; }
+    figcaption { padding:9px 4px 1px; color:var(--muted); font-size:14px; font-weight:700; }
+    .summary { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; padding:19px; background:#fff7e7; border:1px solid #f0dfbb; border-radius:16px; scroll-margin-top:16px; }
+    .summary h2 { margin:0; font-size:21px; color:#6f5428; }
+    .summary p { margin:3px 0 0; color:#715f40; font-size:14px; }
+    .summary .button { background:var(--dark); color:white; }
+    footer { border-top:1px solid var(--line); color:var(--muted); padding:18px 0 25px; font-size:12px; }
+    @media(max-width:560px) { .wrap { width:calc(100% - 22px); } header { padding:27px 0 30px; } header p { font-size:15px; } main { padding-top:20px; } .lesson-head { padding:14px; } figure.page { padding:7px; } }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">مكتبة دروس اللغة العربية</div>
+      <h1>كل صفحة لحالها</h1>
+      <p>تصفحي الصفحات مباشرة من هنا؛ تظهر صفحات كل درس بالتتابع، من دون الحاجة لفتح عارض PDF.</p>
+      <a class="button primary" href="#lessons">ابدئي تصفح الصفحات</a>
+      <a class="button outline" href="#summary">ملخص الدروس</a>
+    </div>
+  </header>
+  <main class="wrap" id="lessons">
+    <p class="intro">اختاري رقم الصفحة للانتقال إليها، أو مرري للأسفل لقراءة الصفحات واحدة بعد الأخرى. يمكنك تنزيل ملف الدرس الأصلي عند الحاجة.</p>
+
+    <section class="lesson" id="ta" aria-labelledby="ta-title">
+      <div class="lesson-head">
+        <h2 id="ta-title">التاء المربوطة والمفتوحة</h2>
+        <p>ملاحظات وتمارين على مواضع التاء المربوطة والتاء المفتوحة · صفحتان</p>
+        <div class="lesson-actions"><a class="download" href="documents/notes-ta.pdf" download>تنزيل ملف الدرس الأصلي PDF</a></div>
+        <nav class="page-nav" aria-label="صفحات درس التاء">
+          <a href="#ta-page-1">١</a><a href="#ta-page-2">٢</a>
+        </nav>
+      </div>
+      <div class="pages">
+        <figure class="page" id="ta-page-1"><img src="pages/ta-1.jpg" alt="الصفحة الأولى: التاء المربوطة والمفتوحة" loading="lazy"><figcaption>الصفحة ١ من ٢</figcaption></figure>
+        <figure class="page" id="ta-page-2"><img src="pages/ta-2.jpg" alt="الصفحة الثانية: التاء المربوطة والمفتوحة" loading="lazy"><figcaption>الصفحة ٢ من ٢</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="lesson" id="grammar" aria-labelledby="grammar-title">
+      <div class="lesson-head">
+        <h2 id="grammar-title">مراجعة قواعد اللغة العربية</h2>
+        <p>النكرة والمعرفة، الهمزات، الجملة الاسمية والنواسخ، الاستفهام والنداء، والمثنى والجمع · ٢٤ صفحة</p>
+        <div class="lesson-actions"><a class="download" href="documents/arabic-lessons.pdf" download>تنزيل ملف الدرس الأصلي PDF</a></div>
+        <nav class="page-nav" aria-label="صفحات مراجعة قواعد اللغة العربية">
+          <a href="#grammar-page-1">١</a><a href="#grammar-page-2">٢</a><a href="#grammar-page-3">٣</a><a href="#grammar-page-4">٤</a><a href="#grammar-page-5">٥</a><a href="#grammar-page-6">٦</a><a href="#grammar-page-7">٧</a><a href="#grammar-page-8">٨</a><a href="#grammar-page-9">٩</a><a href="#grammar-page-10">١٠</a><a href="#grammar-page-11">١١</a><a href="#grammar-page-12">١٢</a><a href="#grammar-page-13">١٣</a><a href="#grammar-page-14">١٤</a><a href="#grammar-page-15">١٥</a><a href="#grammar-page-16">١٦</a><a href="#grammar-page-17">١٧</a><a href="#grammar-page-18">١٨</a><a href="#grammar-page-19">١٩</a><a href="#grammar-page-20">٢٠</a><a href="#grammar-page-21">٢١</a><a href="#grammar-page-22">٢٢</a><a href="#grammar-page-23">٢٣</a><a href="#grammar-page-24">٢٤</a>
+        </nav>
+      </div>
+      <div class="pages">
+        <figure class="page" id="grammar-page-1"><img src="pages/grammar-01.jpg" alt="الصفحة ١ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ١ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-2"><img src="pages/grammar-02.jpg" alt="الصفحة ٢ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ٢ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-3"><img src="pages/grammar-03.jpg" alt="الصفحة ٣ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ٣ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-4"><img src="pages/grammar-04.jpg" alt="الصفحة ٤ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ٤ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-5"><img src="pages/grammar-05.jpg" alt="الصفحة ٥ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ٥ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-6"><img src="pages/grammar-06.jpg" alt="الصفحة ٦ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ٦ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-7"><img src="pages/grammar-07.jpg" alt="الصفحة ٧ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ٧ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-8"><img src="pages/grammar-08.jpg" alt="الصفحة ٨ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ٨ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-9"><img src="pages/grammar-09.jpg" alt="الصفحة ٩ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ٩ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-10"><img src="pages/grammar-10.jpg" alt="الصفحة ١٠ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ١٠ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-11"><img src="pages/grammar-11.jpg" alt="الصفحة ١١ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ١١ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-12"><img src="pages/grammar-12.jpg" alt="الصفحة ١٢ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ١٢ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-13"><img src="pages/grammar-13.jpg" alt="الصفحة ١٣ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ١٣ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-14"><img src="pages/grammar-14.jpg" alt="الصفحة ١٤ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ١٤ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-15"><img src="pages/grammar-15.jpg" alt="الصفحة ١٥ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ١٥ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-16"><img src="pages/grammar-16.jpg" alt="الصفحة ١٦ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ١٦ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-17"><img src="pages/grammar-17.jpg" alt="الصفحة ١٧ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ١٧ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-18"><img src="pages/grammar-18.jpg" alt="الصفحة ١٨ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ١٨ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-19"><img src="pages/grammar-19.jpg" alt="الصفحة ١٩ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ١٩ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-20"><img src="pages/grammar-20.jpg" alt="الصفحة ٢٠ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ٢٠ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-21"><img src="pages/grammar-21.jpg" alt="الصفحة ٢١ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ٢١ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-22"><img src="pages/grammar-22.jpg" alt="الصفحة ٢٢ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ٢٢ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-23"><img src="pages/grammar-23.jpg" alt="الصفحة ٢٣ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ٢٣ من ٢٤</figcaption></figure>
+        <figure class="page" id="grammar-page-24"><img src="pages/grammar-24.jpg" alt="الصفحة ٢٤ من مراجعة قواعد اللغة العربية" loading="lazy"><figcaption>الصفحة ٢٤ من ٢٤</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="lesson" id="feminine" aria-labelledby="feminine-title">
+      <div class="lesson-head">
+        <h2 id="feminine-title">جمع المؤنث السالم</h2>
+        <p>قاعدة تكوين جمع المؤنث السالم وعلامات إعرابه مع أمثلة · صفحة واحدة</p>
+        <div class="lesson-actions"><a class="download" href="documents/feminine-plural.pdf" download>تنزيل ملف الدرس الأصلي PDF</a></div>
+        <nav class="page-nav" aria-label="صفحات درس جمع المؤنث السالم"><a href="#feminine-page-1">١</a></nav>
+      </div>
+      <div class="pages">
+        <figure class="page" id="feminine-page-1"><img src="pages/feminine-1.jpg" alt="صفحة درس جمع المؤنث السالم" loading="lazy"><figcaption>الصفحة ١ من ١</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="summary" id="summary" aria-labelledby="summary-title">
+      <div><h2 id="summary-title">ملخص سريع للمراجعة</h2><p>ملخص من صفحتين يجمع أهم القواعد مع أمثلة وعلامات الإعراب الأساسية.</p></div>
+      <a class="button" href="documents/summary.pdf" download>تنزيل الملخص PDF</a>
+    </section>
+  </main>
+  <footer><div class="wrap">ملاحظات دراسية للمراجعة الشخصية.</div></footer>
+</body>
+</html>
